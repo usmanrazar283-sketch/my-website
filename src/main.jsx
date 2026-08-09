@@ -60,7 +60,7 @@ const AnimatedRoutes = () => {
 function App() {
   return (
     <AuthProvider>
-      <BrowserRouter>
+        <BrowserRouter basename="/my-website">
         <Suspense fallback={<PageLoader />}>
           <AnimatedRoutes />
           <WhatsAppButton />
