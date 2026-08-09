@@ -25,4 +25,5 @@ export default defineConfig({
       'firebase/auth',
     ],
   },
-});
+}); 
+base: '/my-website/',
