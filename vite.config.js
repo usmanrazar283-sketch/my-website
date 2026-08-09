@@ -26,3 +26,4 @@ export default defineConfig({
     ],
   },
 });
+base: '/my-website/'
